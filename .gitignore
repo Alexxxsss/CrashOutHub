@@ -1,0 +1,4 @@
+projects.json
+__pycache__/
+EnginesVersions/*/
+EnginesVersions/crashout_dl_*/
